@@ -24,8 +24,8 @@ Sou um **Desenvolvedor Fullstack Junior**, focado em **Desenvolvimento Web**.
 ---
 
 ## 📬 Contato
-- 📧 Email: gabriel2026diasss@gmail.com 
+- 📧 Email: gabriel2027diasss@gmail.com 
 
 ---
 
-⭐️ *Se gostou dos meus projetos, não esqueça de dar um star!*  
+⭐️ *Se gostou dos meus projetos, não esqueça de dar uma estrela!*  
